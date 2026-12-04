@@ -1,27 +1,42 @@
-# Learning Progress Tracker
+# Coding Platform Progress Tracker
 
-## Completed / Practised
-- Created a GitHub profile.
-- Practised Git repository creation and management.
-- Practised commits, pushes, and repository organisation.
-- Created a CSE103 lab repository.
-- Built a basic online book library using HTML and CSS.
-- Participated in a campus-focused hackathon project.
+# Updated: 04 December 2026
 
-## Currently Learning
-- Python programming.
-- Linux and Bash commands.
-- Git and GitHub workflows.
-- HTML, CSS, and JavaScript.
-- Design thinking and prototyping
-- physics 
-- mathematics
+---
 
-## Future Goals
-- Improve problem-solving skills.
-- Learn data structures and algorithms.
-- Build more web development projects.
-- Explore databases and backend development.
-- Contribute to collaborative projects.
+## HackerRank
 
-docs: add coding platform progress tracker
+- Problems solved: 3 (Say Hello, Python If-Else, Arithmetic Operators)
+- Skill test taken: Python (Basic)
+- Certificate: Pending / Earned (update according to result)
+
+## LeetCode
+
+- Easy attempted: 2 (Two Sum, Palindrome Number)
+- Easy solved: 2
+- Medium attempted: 0
+
+## freeCodeCamp
+
+- Current track: Responsive Web Design
+- Steps completed: 2/ 25
+
+---
+
+## Weekly Goals (update every Monday)
+
+Week of 04 December 2026:
+
+- [ ] 3 HackerRank Python problems
+- [ ] 1 LeetCode Easy problem
+- [ ] 10 freeCodeCamp steps
+
+---
+
+## Monthly Milestones
+
+Month 1: Complete 10 HackerRank problems, attempt Python Basic test.
+
+Month 2: Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp.
+
+Month 3: Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems.
