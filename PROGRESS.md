@@ -23,3 +23,5 @@
 - Build more web development projects.
 - Explore databases and backend development.
 - Contribute to collaborative projects.
+
+docs: add coding platform progress tracker
