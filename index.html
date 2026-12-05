@@ -1,15 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Sanna Khatun | Developer Portfolio</title>
 
     <style>
-
         * {
             box-sizing: border-box;
             margin: 0;
@@ -41,7 +37,6 @@
         h2 {
             color: #2E75B6;
             font-size: 1.15rem;
-            font-weight: bold;
             margin: 32px 0 14px;
             padding-left: 12px;
             border-left: 5px solid #2E75B6;
@@ -55,29 +50,42 @@
         .badge {
             display: inline-block;
             background: #1F4E79;
-            color: #ffffff;
+            color: white;
             padding: 4px 14px;
             border-radius: 16px;
             font-size: 0.82rem;
-            margin: 4px 4px 4px 0;
+            margin: 4px;
+        }
+
         .card {
+            border: 1px solid #d0d8e4;
             border-radius: 8px;
+            background: #f7faff;
+            padding: 20px 22px;
+            margin: 12px 0;
         }
+
         .card p {
+            margin-bottom: 8px;
         }
+
         table {
             width: 100%;
             border-collapse: collapse;
             margin: 14px 0;
-            background: #1F4E79;
-            color: #ffffff;
             text-align: left;
-            font-size: 0.9rem;
-
-        td {
-            padding: 10px 12px;
-            font-size: 0.9rem;
         }
+
+        th, td {
+            padding: 10px 12px;
+            border: 1px solid #d0d8e4;
+        }
+
+        th {
+            background: #1F4E79;
+            color: white;
+        }
+
         tr:nth-child(even) td {
             background: #f0f5fb;
         }
@@ -89,6 +97,7 @@
 
         a:hover {
             text-decoration: underline;
+        }
 
         footer {
             margin-top: 48px;
@@ -98,18 +107,14 @@
             font-size: 0.82rem;
             color: #888888;
         }
-
     </style>
-
 </head>
 
 <body>
 
-    <!-- HEADER -->
-
     <header>
-
         <h1>Hi, I am Sanna Khatun</h1>
+
         <p>
             B.Tech Computer Science and Engineering Student
             • K.R. Mangalam University, Gurugram
@@ -117,20 +122,14 @@
         </p>
 
         <p style="margin-top:12px">
-
             <span class="badge">Python</span>
             <span class="badge">Linux</span>
             <span class="badge">Shell Scripting</span>
             <span class="badge">Git & GitHub</span>
             <span class="badge">REST APIs</span>
             <span class="badge">Markdown</span>
-
         </p>
-
     </header>
-
-
-    <!-- ABOUT ME -->
 
     <h2>About Me</h2>
 
@@ -148,17 +147,10 @@
         my technical knowledge throughout my six semesters.
     </p>
 
-
-    <!-- FEATURED PROJECTS -->
-
     <h2>Featured Projects</h2>
 
-
     <div class="card">
-
-        <h3>
-            CSE103 Lab — GitHub Collaboration & API Interaction
-        </h3>
+        <h3>CSE103 Lab — GitHub Collaboration & API Interaction</h3>
 
         <p>
             An academic lab repository covering Git workflows,
@@ -174,17 +166,14 @@
 
         <p>
             <a href="https://github.com/sannakhatun09/cse103-lab-LAB3"
-               target="_blank">
+               target="_blank" rel="noopener noreferrer">
                 View Repository on GitHub →
             </a>
         </p>
-
     </div>
 
-
     <div class="card">
-
-        <h3>Developer Portfolio Index</h3>
+        <h3>Developer Portfolio</h3>
 
         <p>
             A centralised portfolio containing my repositories,
@@ -199,20 +188,15 @@
 
         <p>
             <a href="https://github.com/sannakhatun09/developer-portfolio"
-               target="_blank">
+               target="_blank" rel="noopener noreferrer">
                 View Repository on GitHub →
             </a>
         </p>
-
     </div>
-
-
-    <!-- TECHNICAL SKILLS -->
 
     <h2>Technical Skills</h2>
 
     <table>
-
         <tr>
             <th>Category</th>
             <th>Technologies</th>
@@ -220,6 +204,7 @@
 
         <tr>
             <td>Languages</td>
+            <td>Python (Beginner), Bash / Shell Scripting</td>
         </tr>
 
         <tr>
@@ -235,64 +220,46 @@
         <tr>
             <td>Platforms</td>
             <td>HackerRank, LeetCode, freeCodeCamp</td>
-
+        </tr>
     </table>
-
-
-    <!-- CERTIFICATIONS AND PROGRESS -->
 
     <h2>Certifications & Progress</h2>
 
     <div class="card">
-
         <h3>HackerRank</h3>
-
+        <p>Python Basic — In Progress</p>
         <p>
-            Python Basic — In Progress
-        </p>
-
-        <p>
-            <a href="https://www.hackerrank.com/"
+            <a href="https://www.hackerrank.com/" target="_blank"
+               rel="noopener noreferrer">
                 Visit HackerRank →
             </a>
         </p>
-
     </div>
 
-
     <div class="card">
-
         <h3>LeetCode</h3>
         <p>
             Practising coding problems and improving
             problem-solving skills.
         </p>
-
-            <a href="https://leetcode.com/"
-               target="_blank">
+        <p>
+            <a href="https://leetcode.com/" target="_blank"
+               rel="noopener noreferrer">
                 Visit LeetCode →
             </a>
         </p>
     </div>
 
-
     <div class="card">
-
         <h3>freeCodeCamp</h3>
-
+        <p>Responsive Web Design — In Progress</p>
         <p>
-            Responsive Web Design — In Progress
-        </p>
-
-        <p>
-               target="_blank">
+            <a href="https://www.freecodecamp.org/" target="_blank"
+               rel="noopener noreferrer">
+                Visit freeCodeCamp →
             </a>
         </p>
-
     </div>
-
-
-    <!-- LEARNING ROADMAP -->
 
     <h2>Learning Roadmap</h2>
 
@@ -304,110 +271,50 @@
     </p>
 
     <p style="margin-top:12px">
-
         <strong>Chosen Specialisation:</strong> Track A
-
     </p>
 
-    </footer>
-</html>
-
-</body>
-
-    <p style="margin-top:12px">
-
-
+    <div class="card">
         <p>
-            Updated December 2026
+            <a href="https://github.com/sannakhatun09/developer-portfolio/blob/main/LEARNING_ROADMAP.md"
+               target="_blank" rel="noopener noreferrer">
+                View My Six-Semester Learning Roadmap →
+            </a>
         </p>
-        <a href="https://github.com/sannakhatun09/developer-portfolio/blob/main/LEARNING_ROADMAP.md"
-
-        <p>
-            Sanna Khatun | Developer Portfolio
-        </p>
-            Built with HTML & CSS
-
-            • Hosted on GitHub Pages
-        </p>
-
-
-        <p>
-
-    <footer>
-    <!-- FOOTER -->
-
-           target="_blank">
-
     </div>
-        </p>
-
-            View My Six-Semester Learning Roadmap →
-
-            </a>
-                2601010050@krmu.edu.in
-
-        </a>
-
-
-    </p>
-            <a href="mailto:2601010050@krmu.edu.in">
-
-            <strong>College Email:</strong>
-
-
-
-        <p>
-            </a>
-        </p>
-
-    <!-- CONTACT -->
-                View My LinkedIn Profile
-
 
     <h2>Contact</h2>
 
-
     <div class="card">
-
-               target="_blank">
         <p>
             <strong>GitHub:</strong>
-            <a href="https://www.linkedin.com/in/sanna-khatun-5448b0436/"
-
             <a href="https://github.com/sannakhatun09"
-
-               target="_blank">
-
+               target="_blank" rel="noopener noreferrer">
                 github.com/sannakhatun09
-
             </a>
         </p>
 
-
         <p>
             <strong>LinkedIn:</strong>
-                Visit freeCodeCamp →
-            <a href="https://www.freecodecamp.org/"
+            <a href="https://www.linkedin.com/in/sanna-khatun-5448b0436/"
+               target="_blank" rel="noopener noreferrer">
+                View My LinkedIn Profile
+            </a>
+        </p>
 
         <p>
+            <strong>College Email:</strong>
+            <a href="mailto:2601010050@krmu.edu.in">
+                2601010050@krmu.edu.in
+            </a>
+        </p>
+    </div>
 
-               target="_blank">
-        </tr>
-            <td>Python (Beginner), Bash / Shell Scripting</td>
+    <footer>
+        <p>Updated December 2026</p>
+        <p>Sanna Khatun | Developer Portfolio</p>
+        <p>Built with HTML & CSS • Hosted on GitHub Pages</p>
+    </footer>
 
-        }
-
-            border-bottom: 1px solid #e0e8f0;
-        }
-            padding: 10px 12px;
-        th {
-
-        }
-
-            margin-bottom: 8px;
-
-            margin: 12px 0;
-            background: #f7faff;
-            padding: 20px 22px;
-            border: 1px solid #d0d8e4;
-        }
+</body>
+</html>
